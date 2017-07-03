@@ -1,1 +1,1 @@
-![](https://github.com/eschafir/tpi-audites-centralized/blob/master/AuditERS%20-%20Class%20Diagram.png)
+![](https://github.com/eschafir/tpi-audites-centralized/blob/master/Auditers%20-%20Class%20Diagram.png)
